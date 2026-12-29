@@ -26,6 +26,7 @@ A curated list of awesome Gradient frameworks, libraries and software and resour
 ## CSS
 
 * [auroral](https://github.com/LunarLogic/auroral) - Animated background gradients with pure CSS.
+* [Colorgrade](https://colorgrade.online/) - Free browser-based CSS toolkit with gradient, mesh gradient, pattern, box shadow, border, glassmorphism, neumorphism, text gradient and image-to-gradient generators, live preview and copy-ready CSS.
 * [nib](https://github.com/stylus/nib) - Stylus mixins, utilities, components, and gradient image generation.
 * [webgradients](https://github.com/itmeo/webgradients) - A curated collection of splendid gradients made in CSS3, .sketch and .PSD formats.
 
